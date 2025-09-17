@@ -1,0 +1,32 @@
+body {
+    background-color: #272B30; /* Cor de fundo do tema Slate */
+    color: #E2E8F0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+.header { text-align: center; color: #FFFFFF; background-color: #22262A; padding: 10px 0; border-bottom: 1px solid #454545; }
+.main-container { display: flex; }
+.sidebar { width: 250px; background-color: #3A3F44; padding: 20px; height: 100vh; }
+.sidebar h3 { color: #FFFFFF; }
+.sidebar hr { border-color: #FFFFFF; }
+.nav-link { display: block; color: #E2E8F0; text-decoration: none; padding: 10px 15px; margin: 5px 0; border-radius: 5px; transition: background-color 0.2s; }
+.nav-link:hover, .nav-link.active { background-color: #007BFF; }
+.content { flex-grow: 1; padding: 20px; }
+
+/* ESTILO CORRIGIDO PARA OS CARDS */
+.kpi-card-wrapper {
+    padding: 10px; /* Adiciona espaçamento ao redor de cada card */
+}
+.kpi-card {
+    background-color: #3A3F44;
+    border-radius: 8px;
+    height: 100%;
+}
+.kpi-title { font-size: 1rem; color: #ADB5BD; }
+.kpi-value { font-size: 2rem; font-weight: bold; color: #FFFFFF; }
+.chart-card {
+    background-color: #3A3F44;
+    border-radius: 8px;
+    padding: 15px;
+    height: 100%;
+}
