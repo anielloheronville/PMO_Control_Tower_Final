@@ -213,7 +213,7 @@ pyzmq==27.0.2
 referencing==0.36.2
 regex==2025.8.29
 reportlab==4.4.3
-requests==2.32.4
+requests
 requests-oauthlib==2.0.0
 requests-toolbelt==1.0.0
 retrying==1.4.2
@@ -282,4 +282,5 @@ yfinance==0.2.65
 zipp==3.23.0
 zope.interface==7.2
 zstandard==0.24.0
+
 
